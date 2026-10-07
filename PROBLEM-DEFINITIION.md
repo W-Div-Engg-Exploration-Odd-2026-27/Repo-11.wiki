@@ -144,7 +144,7 @@
 
 
 
-2. Problem Definition for Functions
+ Problem Definition for Functions
 The system must autonomously detect a user utilizing an ESP32 camera and a Time-of-Flight (ToF) distance sensor array. It needs to process this sensor and vision data via an onboard ESP32-S3 microcontroller to drive horizontal rotation using a brushless gimbal motor with a magnetic encoder, and vertical tilt using a dual-arm parallel linkage and gimbal motor. Continuous 180° rotation must be enabled through a mechanical gearbox or the rotor shaft of the main motor. Additionally, the device must adjust airflow by scaling fan PWM speed proportionally to ToF distance data, provide extra cooling via an ultrasonic piezo misting atomizer, and allow touchless control through TinyML hand gesture recognition. Finally, it must display tracking status using an RGB LED ring indicator and manage power efficiently by automatically entering a low-power sleep mode after three minutes of user absence.
 2. Problem Definition for Objectives
 The primary objective is to autonomously track and cool a user at a desk. The device must be highly portable and compact, which is achieved by housing it in a lightweight 3D-printed PETG enclosure. Furthermore, it aims to deliver high tracking stability during operation by implementing closed-loop Field-Oriented Control (FOC) drivers.
