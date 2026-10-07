@@ -121,3 +121,111 @@
 </tr>
 
 </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Serial No</th>
+      <th rowspan="2">Subfunctions</th>
+      <th colspan="4">CONCEPT DESIGN</th>
+    </tr>
+    <tr>
+      <th>Concept 1</th>
+      <th>Concept 2</th>
+      <th>Concept 3</th>
+      <th>Concept 4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>User Detection & Tracking</td>
+      <td>ESP32-CAM</td>
+      <td>Camera + ToF sensor</td>
+      <td>Thermal IR array</td>
+      <td>Ultrasonic array</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Pan / Yaw Movement</td>
+      <td>Standard servo</td>
+      <td>FOC brushless motor</td>
+      <td>Stepper motor</td>
+      <td>DC gear-motor</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Tilt / Pitch Movement</td>
+      <td>Micro servo</td>
+      <td>Dual-arm FOC motor</td>
+      <td>Linear actuator</td>
+      <td>Worm gear</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Airflow Generation</td>
+      <td>Axial blade fan</td>
+      <td>Bladeless air loop</td>
+      <td>Cross-flow fan</td>
+      <td>Dual blowers</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>User Control & Interface</td>
+      <td>Manual switches</td>
+      <td>TinyML hand gestures</td>
+      <td>IR remote control</td>
+      <td>Mobile App</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Environmental Cooling Assist</td>
+      <td>Dry air only</td>
+      <td>Ultrasonic misting</td>
+      <td>Peltier cold plate</td>
+      <td>Wet-wick filter</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Chassis & Base Stabilization</td>
+      <td>Plastic plate</td>
+      <td>Weighted metal base</td>
+      <td>Aluminum chassis</td>
+      <td>Desk clamp</td>
+    </tr>
+  </tbody>
+</table>
