@@ -1,3 +1,6 @@
+1. QUESTION AND ANSWER
+
+
 <table>
   <thead>
     <tr>
@@ -151,4 +154,4 @@ The primary objective is to autonomously track and cool a user at a desk. The de
 3. Problem Definition for Constraints
 The development and operation of this prototype are subject to strict boundaries. Financially, the target cost of the prototype must remain under ₹10,000 INR. Electrically, the system must be powered by an external 12V DC power adapter equipped with a buck converter. Operationally, the maximum tracking distance limit is restricted to up to 4.0 meters indoors.
 4. Comprehensive Problem Definition
-The goal of this engineering project is to develop a compact, portable, and autonomous desk fan that tracks and cools a user, housed in a lightweight 3D-printed PETG enclosure. The system must detect the user via an ESP32 camera and ToF sensor array, processing the data through an ESP32-S3 microcontroller to actuate gimbal motors for horizontal and vertical tracking with continuous 180° rotation. It must feature dynamic airflow adjustment based on distance, an ultrasonic misting atomizer for additional cooling, TinyML hand gesture controls, an RGB LED status indicator, and an auto-sleep power management system. The system must maintain high tracking stability utilizing closed-loop FOC drivers. The entire design must be executed within strict constraints: the prototype cost cannot exceed ₹10,000 INR, it must be powered by an external 12V DC adapter with a buck converter, and its indoor tracking range is limited to a maximum of 4.0 meters.
+The goal of this engineering project is to develop a compact, portable, and autonomous desk fan that tracks and cools a user, housed in a lightweight 3D-printed PETG enclosure. The system must detect the user via an ESP32 camera and ToF sensor array, processing the data through an ESP32-S3 microcontroller to actuate gimbal motors for horizontal and vertical tracking with continuous 180° rotation. It must feature dynamic airflow adjustment based on distance, an ultrasonic misting atomizer for additional cooling, TinyML hand gesture controls, an RGB LED status indicator, and an auto-sleep power management system. The system must maintain high tracking stability utilizing closed-loop FOC drivers. The entire design must be executed within strict constraints: the prototype cost cannot exceed ₹10,000 INR, it must be powered by an external 12V DC adapter with a buck converter, and its indoor tracking range is limited to a maximum of 4.0 m
